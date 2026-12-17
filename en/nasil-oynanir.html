@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to play — Mahzen</title>
+<meta name="description" content="All Mahzen controls and your first 10 minutes. Key bindings are taken from the game's code.">
+<meta name="theme-color" content="#0b0908">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahzen">
+<meta property="og:title" content="How to play — Mahzen">
+<meta property="og:description" content="All Mahzen controls and your first 10 minutes. Key bindings are taken from the game's code.">
+<meta property="og:image" content="../assets/oda-tapinak.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="tr" href="../nasil-oynanir.html">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+<header class="ust"><div class="ust-ic">
+<a class="marka" href="index.html" aria-label="Mahzen home page">Mahzen</a>
+<div class="dil" aria-label="Language"><a href="../nasil-oynanir.html" lang="tr" hreflang="tr">TR</a><a href="nasil-oynanir.html" lang="en" hreflang="en" aria-current="true">EN</a></div>
+<details><summary>Menu</summary><nav class="menu" aria-label="Main menu"><a href="hakkinda.html">About</a><a href="nasil-oynanir.html" aria-current="page">How to play</a><a href="oynanis.html">Gameplay</a><a href="kurallar.html">Rules</a><a href="sistemler.html">Systems</a><a href="dusman.html">Enemy</a><a href="coop.html">Co-op</a><a href="ayarlar-erisilebilirlik.html">Settings</a><a href="odalar.html">Rooms</a><a href="sss.html">FAQ</a><a href="basin-kiti.html">Press kit</a></nav></details>
+</div></header>
+<main id="icerik">
+
+
+<div class="yazi">
+<h1>How to play</h1>
+<p>These are the default keys. Some can be changed on the settings screen.</p>
+</div>
+
+<h2>Controls</h2>
+<div class="tablo-kap"><table>
+<thead><tr><th>Key</th><th>What it does</th><th>Example</th></tr></thead>
+<tbody>
+<tr><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> + mouse</td><td>Walk and look around.</td><td>Look at the doorways with the mouse while moving down a corridor.</td></tr>
+<tr><td><kbd>Q</kbd></td><td>Pick up / use. Takes the item you are looking at.</td><td>Look at a lighter on a table and press Q.</td></tr>
+<tr><td><kbd>F</kbd></td><td>Open doors, drawers and wardrobes, read notes.</td><td>Look at a door handle and press F.</td></tr>
+<tr><td><kbd>E</kbd></td><td>Hang and light the curse. With the inventory open, uses the selected item.</td><td>Press E while looking at the hanger outside a door. In the inventory, select lighter fuel and press E.</td></tr>
+<tr><td><kbd>I</kbd></td><td>Open and close the inventory.</td><td>Press I to see the fuel and lighter you hold.</td></tr>
+<tr><td><kbd>K</kbd></td><td>Flashlight on and off.</td><td>Turn it off when you do not need the light, to save battery.</td></tr>
+<tr><td><kbd>G</kbd></td><td>Drop or throw a key.</td><td>Throw the key you hold in another direction while running from her.</td></tr>
+<tr><td><kbd>H</kbd></td><td>Open the floor plan. Shows rooms and cursed rooms.</td><td>Press H when you lose your way.</td></tr>
+<tr><td><kbd>P</kbd></td><td>Pause and open the menu.</td><td>Press P to take a break, press P again to resume.</td></tr>
+<tr><td><kbd>V</kbd></td><td>Hide in a wardrobe and come out.</td><td>Press V in front of a nearby wardrobe as she approaches.</td></tr>
+<tr><td>Arrow keys</td><td>Navigate the inventory.</td><td>Press Down to move to the next item.</td></tr>
+<tr><td><kbd>Tab</kbd></td><td>Switch floors on the inventory floor plan.</td><td>Press Tab to see the upper floor.</td></tr>
+</tbody></table></div>
+<p class="not">The flashlight and the inventory cannot share a key. If you assign the same key, the flashlight moves to another key automatically.</p>
+
+
+<h2>Try it: curse a room</h2>
+<p>Try the real rule of the game right here. Do the steps in order, or try breaking the order.</p>
+<div class="demo" id="lanet-demo" data-dil="en">
+<div class="sahne" id="sahne" data-durum="bos" role="img" aria-label="A door with a hanger beside it and green fog in front of the door">
+<div class="oda"></div>
+<div class="sis sis-a"></div><div class="sis sis-b"></div>
+<div class="kapi"><div class="kapi-kanat"><i></i></div><span class="kilit">LOCKED</span></div>
+<div class="askilik"><div class="asili"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 2v14M22 16h20l4 16c0 8-6 14-14 14s-14-6-14-14z"/></svg><b class="alev"></b></div></div>
+</div>
+<div class="panel-demo">
+<div class="sayac"><span>Lighter fuel</span><div class="hucreler" id="hucreler"><i></i><i></i><i></i><i></i></div></div>
+<div class="sayac"><span>Health</span><div class="cubuk"><b id="can-dolu"></b></div><em id="can-yazi">100</em></div>
+<div class="dugmeler">
+<button type="button" class="dugme dugme-ince" data-adim="gaz">1 · Fill the lighter</button>
+<button type="button" class="dugme dugme-ince" data-adim="as">2 · Hang the curse</button>
+<button type="button" class="dugme dugme-ince" data-adim="yak">3 · Light it</button>
+<button type="button" class="dugme dugme-ince" data-adim="gir">4 · Step into the fog</button>
+<button type="button" class="dugme dugme-ince" data-adim="ilac">5 · Drink an antidote</button>
+<button type="button" class="dugme dugme-ince" data-adim="al">Take the curse back</button>
+<button type="button" class="dugme dugme-ince" data-adim="sifirla">Start over</button>
+</div>
+<p class="durum" id="durum" aria-live="polite">Your lighter is empty. Fill it first.</p>
+</div>
+</div>
+
+<h2>The first 10 minutes, step by step</h2>
+<ol class="adim">
+<li><strong>Pick a difficulty.</strong> Four difficulties appear at the start: Easy, Normal, Hard and Expert. Difficulty changes how often the girl uses each mode.</li>
+<li><strong>Wait while it loads.</strong> The screen stays dark until the map and all items are in place. Then a short intro scene plays.</li>
+<li><strong>Look around.</strong> You step into a dark corridor. Turn on your flashlight (<kbd>K</kbd>) and look at the tables, drawers and wardrobes near you.</li>
+<li><strong>Search for items.</strong> Open drawers and wardrobes with <kbd>F</kbd>. Take what you see with <kbd>Q</kbd>. Every item you take appears as a short line at the bottom left of the screen.</li>
+<li><strong>Find a lighter and fuel.</strong> A lighter is empty when you first find it. Lighter fuel is a separate item. Open the inventory (<kbd>I</kbd>), select the fuel and press <kbd>E</kbd> to fill the lighter. One fuel is enough for four curses.</li>
+<li><strong>Find a room key.</strong> A locked door shows a "locked" message. Once you have the key, open the door with <kbd>F</kbd>.</li>
+<li><strong>Find the curse item.</strong> Every room asks for its own curse. Take the item that carries the room's name.</li>
+<li><strong>Hang it on the hanger outside the door.</strong> Every curse door has a hanger beside it. Hang the curse there and light it with the lighter. The room is cursed only while nobody is inside. If someone is in the room, the action is refused.</li>
+<li><strong>Watch the fog.</strong> The door locks and green fog fills the room. The fog also spills a short way in front of the door. Your health bar sits at the bottom left. Health drains inside the fog.</li>
+<li><strong>Check your supplies.</strong> See your batteries, fuel and antidotes in the inventory. Open the map (<kbd>H</kbd>) and decide on the next room.</li>
+</ol>
+<p class="not">These steps describe the game as it is now. Details may change.</p>
+<div class="satir" style="margin-top:3rem"><a class="dugme" data-ayar-link="steam" href="#">Add to your Steam wishlist</a></div>
+</main>
+<footer class="alt-bilgi"><div class="alt-ic">
+<p>Mahzen. A game by Ömer Gülten.</p>
+<nav aria-label="Links"><a data-ayar-link="youtube" href="#">YouTube</a><a data-ayar-link="instagram" href="#">Instagram</a><a data-ayar-link="tiktok" href="#">TikTok</a><a href="gunluk.html">Log</a><a href="yol-haritasi.html">Roadmap</a><a href="gelistirici.html">Developer</a></nav>
+</div></footer>
+<script src="../ayarlar.js"></script>
+<script src="../site.js"></script>
+<script src="../mekanik.js"></script>
+</body>
+</html>

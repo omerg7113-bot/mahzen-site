@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Developer log — Mahzen</title>
+<meta name="description" content="Short notes from Mahzen's development.">
+<meta name="theme-color" content="#0b0908">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahzen">
+<meta property="og:title" content="Developer log — Mahzen">
+<meta property="og:description" content="Short notes from Mahzen's development.">
+<meta property="og:image" content="../assets/oda-tapinak.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="tr" href="../gunluk.html">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+<header class="ust"><div class="ust-ic">
+<a class="marka" href="index.html" aria-label="Mahzen home page">Mahzen</a>
+<div class="dil" aria-label="Language"><a href="../gunluk.html" lang="tr" hreflang="tr">TR</a><a href="gunluk.html" lang="en" hreflang="en" aria-current="true">EN</a></div>
+<details><summary>Menu</summary><nav class="menu" aria-label="Main menu"><a href="hakkinda.html">About</a><a href="nasil-oynanir.html">How to play</a><a href="oynanis.html">Gameplay</a><a href="kurallar.html">Rules</a><a href="sistemler.html">Systems</a><a href="dusman.html">Enemy</a><a href="coop.html">Co-op</a><a href="ayarlar-erisilebilirlik.html">Settings</a><a href="odalar.html">Rooms</a><a href="sss.html">FAQ</a><a href="basin-kiti.html">Press kit</a></nav></details>
+</div></header>
+<main id="icerik">
+
+
+<div class="yazi">
+<h1>Developer log</h1>
+
+<div class="gunluk-yazi"><p><time datetime="2026-12-16">16 December 2026</time></p>
+<h2>Green fog</h2>
+<p>We added a new look to cursed rooms: a lemon-green fog that hangs from above. The fog arrives thick, then thins and stays as a fine layer on the floor. Once it starts it does not disappear; only a special command clears it. The effect is purely visual and does not touch how the game runs.</p></div>
+
+<div class="gunluk-yazi"><p><time datetime="2026-12-14">14 December 2026</time></p>
+<h2>The lighter, the curse and the door hanger</h2>
+<p>The core of the game changed. You used to seal a room with an item from a safe. Now you hang a curse item on the hanger outside the door and light it with a lighter. The lighter, the hangers beside doors and the rule that a room must be empty before it is cursed came with this work. A green threshold light also glows outside every cursed door.</p></div>
+
+<div class="gunluk-yazi"><p><time datetime="2026-12-07">7 December 2026</time></p>
+<h2>Simpler inventory and floor plan</h2>
+<p>We made the inventory screen more readable: a dark palette, one-line descriptions and the removal of room grouping. The floor plan was redrawn larger and wall gaps were cleaned up. The plan embedded in the inventory is framed by a dark vignette. A counter in one corner shows how many rooms are done.</p></div>
+
+<div class="gunluk-yazi"><p><time datetime="2026-12-03">3 December 2026</time></p>
+<h2>First version of the outdoors</h2>
+<p>The outside of the manor was filled in for the first time: an entrance cellar, a garden and the surrounding grounds. Animals roam outside too. This version is a start and will be reviewed in later passes.</p></div>
+
+<div class="gunluk-yazi"><p><time datetime="2026-11-29">29 November 2026</time></p>
+<h2>A settings class for jump scares</h2>
+<p>To make the scare scenes more controllable we gathered the jump-scare settings in one place. The girl's lunge at the camera, how the face appears and the head turn are now driven by adjustable values. This was the first step toward letting players reduce the fear.</p></div>
+
+<div class="gunluk-yazi"><p><time datetime="2026-11-22">22 November 2026</time></p>
+<h2>The character's hands and flashlight</h2>
+<p>We gave the player character and its arms a new model. The right hand holds the flashlight and the left hand uses doors, items and drawers. The camera is fixed to the character's eyes, so the view is more natural while walking.</p></div>
+</div>
+<div class="satir" style="margin-top:3rem"><a class="dugme" data-ayar-link="steam" href="#">Add to your Steam wishlist</a></div>
+</main>
+<footer class="alt-bilgi"><div class="alt-ic">
+<p>Mahzen. A game by Ömer Gülten.</p>
+<nav aria-label="Links"><a data-ayar-link="youtube" href="#">YouTube</a><a data-ayar-link="instagram" href="#">Instagram</a><a data-ayar-link="tiktok" href="#">TikTok</a><a href="gunluk.html" aria-current="page">Log</a><a href="yol-haritasi.html">Roadmap</a><a href="gelistirici.html">Developer</a></nav>
+</div></footer>
+<script src="../ayarlar.js"></script>
+<script src="../site.js"></script>
+<script src="../mekanik.js"></script>
+</body>
+</html>

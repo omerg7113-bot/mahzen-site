@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahzen — horror game</title>
+<meta name="description" content="Mahzen is a 1–4 player PC horror game about cursing every room of a dark manor while managing flashlight batteries and lighter fuel.">
+<meta name="theme-color" content="#0b0908">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahzen">
+<meta property="og:title" content="Mahzen — horror game">
+<meta property="og:description" content="Mahzen is a 1–4 player PC horror game about cursing every room of a dark manor while managing flashlight batteries and lighter fuel.">
+<meta property="og:image" content="../assets/oda-tapinak.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="tr" href="../index.html">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<a class="atla" href="#icerik">Skip to content</a>
+<header class="ust"><div class="ust-ic">
+<a class="marka" href="index.html" aria-label="Mahzen home page">Mahzen</a>
+<div class="dil" aria-label="Language"><a href="../index.html" lang="tr" hreflang="tr">TR</a><a href="index.html" lang="en" hreflang="en" aria-current="true">EN</a></div>
+<details><summary>Menu</summary><nav class="menu" aria-label="Main menu"><a href="hakkinda.html">About</a><a href="nasil-oynanir.html">How to play</a><a href="oynanis.html">Gameplay</a><a href="kurallar.html">Rules</a><a href="sistemler.html">Systems</a><a href="dusman.html">Enemy</a><a href="coop.html">Co-op</a><a href="ayarlar-erisilebilirlik.html">Settings</a><a href="odalar.html">Rooms</a><a href="sss.html">FAQ</a><a href="basin-kiti.html">Press kit</a></nav></details>
+</div></header>
+<main id="icerik">
+<section class="kahraman" aria-label="The Temple: a dim room full of candles."><img src="../assets/oda-tapinak.jpg" alt="The Temple: a dim room full of candles." width="1600" height="900"><div class="hero-sis" aria-hidden="true"></div><div class="kahraman-yazi"><h1>Mahzen</h1><p>Curse every room of a dark manor. Before your battery, your lighter fuel and your nerve run out.</p><div class="satir"><a class="dugme" data-ayar-link="steam" href="#">Add to your Steam wishlist</a><a class="dugme dugme-ince" href="nasil-oynanir.html">How to play</a></div></div></section>
+
+<div class="yazi">
+<h2>What is it?</h2>
+<p>Mahzen is a first-person horror game set in an old two-storey manor. The house has 22 rooms and your goal is to curse every one. You collect items, hang a curse on the hanger outside each door, light it with a lighter and seal the room. The door locks and green fog fills the room. The fog affects you as well as your route.</p>
+<p>You are not alone in the house. A girl wanders the dark and tries to hear you. Your flashlight battery and lighter fuel are limited, so you decide what to spend and when.</p>
+<p>The game supports 1 to 4 players. You can enter the same house with friends over Steam.</p>
+</div>
+
+<h2>Items</h2>
+<div class="esyalar">
+<div class="esya"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4v12M22 16h20l4 16c0 8-6 14-14 14s-14-6-14-14zM26 52l6 8 6-8"/><circle cx="32" cy="30" r="3"/></svg><h3>Curse</h3><p>Hung on the hanger outside the door. Every room asks for its own curse.</p></div>
+<div class="esya"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="26" width="24" height="32" rx="4"/><path d="M20 38h24M32 26v-6c-6-4-6-10 0-16 6 6 6 12 0 16"/></svg><h3>Lighter</h3><p>Starts empty. It needs fuel to light a curse.</p></div>
+<div class="esya"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="20" width="28" height="38" rx="6"/><path d="M26 20v-8h12v8M18 34h28M18 46h28"/></svg><h3>Lighter fuel</h3><p>Fills the lighter. One fuel is good for four lights.</p></div>
+<div class="esya"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="20" width="44" height="24" rx="3"/><path d="M52 28h6v8h-6M16 28v8M24 28v8M32 28v8"/></svg><h3>Flashlight battery</h3><p>Recharges the flashlight completely.</p></div>
+<div class="esya"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 6h12M28 6v14L16 52a6 6 0 0 0 6 8h20a6 6 0 0 0 6-8L36 20V6M24 40h16M32 34v12"/></svg><h3>Antidote</h3><p>Restores 60 percent of your health.</p></div>
+</div>
+
+<h2>Try it: curse a room</h2>
+<p>Try the real rule of the game right here. Do the steps in order, or try breaking the order.</p>
+<div class="demo" id="lanet-demo" data-dil="en">
+<div class="sahne" id="sahne" data-durum="bos" role="img" aria-label="A door with a hanger beside it and green fog in front of the door">
+<div class="oda"></div>
+<div class="sis sis-a"></div><div class="sis sis-b"></div>
+<div class="kapi"><div class="kapi-kanat"><i></i></div><span class="kilit">LOCKED</span></div>
+<div class="askilik"><div class="asili"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 2v14M22 16h20l4 16c0 8-6 14-14 14s-14-6-14-14z"/></svg><b class="alev"></b></div></div>
+</div>
+<div class="panel-demo">
+<div class="sayac"><span>Lighter fuel</span><div class="hucreler" id="hucreler"><i></i><i></i><i></i><i></i></div></div>
+<div class="sayac"><span>Health</span><div class="cubuk"><b id="can-dolu"></b></div><em id="can-yazi">100</em></div>
+<div class="dugmeler">
+<button type="button" class="dugme dugme-ince" data-adim="gaz">1 · Fill the lighter</button>
+<button type="button" class="dugme dugme-ince" data-adim="as">2 · Hang the curse</button>
+<button type="button" class="dugme dugme-ince" data-adim="yak">3 · Light it</button>
+<button type="button" class="dugme dugme-ince" data-adim="gir">4 · Step into the fog</button>
+<button type="button" class="dugme dugme-ince" data-adim="ilac">5 · Drink an antidote</button>
+<button type="button" class="dugme dugme-ince" data-adim="al">Take the curse back</button>
+<button type="button" class="dugme dugme-ince" data-adim="sifirla">Start over</button>
+</div>
+<p class="durum" id="durum" aria-live="polite">Your lighter is empty. Fill it first.</p>
+</div>
+</div>
+
+<h2>Try it: darkness and the flashlight</h2>
+<p>Move your mouse (or finger) over the image. If you turn the flashlight off everything goes dark. The battery drains while it is on.</p>
+<div class="fener-demo" id="fener-demo" data-dil="en">
+<div class="fener-alan" id="fener-alan" tabindex="0" aria-label="Flashlight demo: move the mouse">
+<img src="../assets/oda-cocuk.jpg" alt="The Children's Room in dim light" width="1600" height="900" loading="lazy">
+<div class="karanlik" id="karanlik"></div>
+</div>
+<div class="fener-panel">
+<div class="sayac"><span>Flashlight battery</span><div class="cubuk"><b id="pil-dolu"></b></div><em id="pil-yazi">100</em></div>
+<div class="dugmeler">
+<button type="button" class="dugme dugme-ince" id="fener-ac" aria-pressed="true">Turn it off</button>
+<button type="button" class="dugme dugme-ince" id="pil-yenile">Replace battery</button>
+</div>
+</div>
+</div>
+
+<h2>Why play it</h2>
+<div class="izgara">
+<div class="kart"><h3>A clear goal</h3><p>There is no quest list. One objective: curse every room. Everything else either makes that harder or easier.</p></div>
+<div class="kart"><h3>Scarce supplies</h3><p>Batteries run out. Lighters start empty and need fuel. Antidotes are limited. You have to finish without spending everything.</p></div>
+<div class="kart"><h3>The dark is dark</h3><p>Your flashlight is your only guide, and curse fog narrows your view. That is something to plan around.</p></div>
+<div class="kart"><h3>Every run differs</h3><p>Room keys and items are redistributed each game. The game checks for unsolvable layouts and tries to fix them.</p></div>
+<div class="kart"><h3>She can hear you</h3><p>The girl has three modes. In some, she listens to your footsteps, doors and your microphone.</p></div>
+<div class="kart"><h3>Adjustable fear</h3><p>There are settings for jump-scare volume, screen shake and light flicker, so you can tune the game to your own limits.</p></div>
+</div>
+
+<h2>Features at a glance</h2>
+<ul>
+<li>2 floors, 22 rooms, 20 room keys redistributed every game</li>
+<li>Curse, lighter, lighter fuel, flashlight battery and antidote items</li>
+<li>Green curse fog at doors and inside rooms, with health that drains inside the fog</li>
+<li>A three-mode enemy and a mischievous doll</li>
+<li>1–4 player Steam co-op</li>
+<li>Turkish interface</li>
+</ul>
+
+<h2>Screenshots</h2>
+<p>These frames are from development. The current game may look different.</p>
+<div class="galeri">
+<figure><a href="../assets/oda-tapinak.jpg"><img src="../assets/oda-tapinak.jpg" alt="The Temple: a dim stone-floored room full of candles, with a table and a tall cabinet." loading="lazy" width="1600" height="900"></a></figure>
+<figure><a href="../assets/oda-kutuphane.jpg"><img src="../assets/oda-kutuphane.jpg" alt="The Library: a bookcase, a long table, chairs and a painting on the wall." loading="lazy" width="1600" height="900"></a></figure>
+<figure><a href="../assets/oda-cocuk.jpg"><img src="../assets/oda-cocuk.jpg" alt="The Children's Room: a wheelchair, a ball, a rubber duck and a round rug." loading="lazy" width="1600" height="900"></a></figure>
+<figure><a href="../assets/oda-yatak.jpg"><img src="../assets/oda-yatak.jpg" alt="The Bedroom: a curtained window, a wooden floor and a bed." loading="lazy" width="1600" height="900"></a></figure>
+<figure><a href="../assets/oda-ofis.jpg"><img src="../assets/oda-ofis.jpg" alt="The Office: a writing desk, a chandelier and a red rug." loading="lazy" width="1600" height="900"></a></figure>
+<figure><a href="../assets/oda-salon.jpg"><img src="../assets/oda-salon.jpg" alt="The Salon: a table, a wooden floor, a tall clock and a heavy door." loading="lazy" width="1600" height="900"></a></figure>
+</div>
+<p><a class="dugme dugme-ince" href="basin-kiti.html">Press kit and image downloads</a></p>
+<div class="satir" style="margin-top:3rem"><a class="dugme" data-ayar-link="steam" href="#">Add to your Steam wishlist</a></div>
+</main>
+<footer class="alt-bilgi"><div class="alt-ic">
+<p>Mahzen. A game by Ömer Gülten.</p>
+<nav aria-label="Links"><a data-ayar-link="youtube" href="#">YouTube</a><a data-ayar-link="instagram" href="#">Instagram</a><a data-ayar-link="tiktok" href="#">TikTok</a><a href="gunluk.html">Log</a><a href="yol-haritasi.html">Roadmap</a><a href="gelistirici.html">Developer</a></nav>
+</div></footer>
+<script src="../ayarlar.js"></script>
+<script src="../site.js"></script>
+<script src="../mekanik.js"></script>
+</body>
+</html>
