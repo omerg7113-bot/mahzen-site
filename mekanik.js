@@ -32,6 +32,17 @@
     var canDolu = document.getElementById("can-dolu"), canYazi = document.getElementById("can-yazi"), durum = document.getElementById("durum");
     var girBtn = kok.querySelector('[data-adim="gir"]');
     var gaz = 0, asili = false, yanik = false, icerde = false, can = 100, zam = null;
+    var vid = document.getElementById("lanet-video"), seg = null, kont = null;
+    var vOyna = function (bas, bit, dongu) {
+      if (!vid) return;
+      seg = { bit: bit, dongu: dongu };
+      try { vid.currentTime = bas; var p = vid.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+      if (!kont) kont = setInterval(function () {
+        if (!seg) { clearInterval(kont); kont = null; return; }
+        if (vid.currentTime >= seg.bit) { if (seg.dongu != null) { vid.currentTime = seg.dongu; } else { vid.pause(); seg = null; } }
+      }, 40);
+    };
+    var vSifirla = function () { seg = null; if (vid) { try { vid.pause(); vid.currentTime = 0.5; } catch (e) {} } };
     var yaz = function (m) { durum.textContent = m; };
     var ciz = function () {
       hucre.forEach(function (h, i) { h.classList.toggle("dolu", i < gaz); });
@@ -44,12 +55,12 @@
     var dur = function () { if (zam) { clearInterval(zam); zam = null; } icerde = false; };
     var adimlar = {
       gaz: function () { if (gaz === 4) { yaz(T.gazZaten); return; } gaz = 4; yaz(T.gazDolu); },
-      as: function () { if (yanik) { yaz(T.asYanik); return; } if (asili) { yaz(T.asZaten); return; } asili = true; yaz(T.asildi); },
+      as: function () { if (yanik) { yaz(T.asYanik); return; } if (asili) { yaz(T.asZaten); return; } asili = true; yaz(T.asildi); vOyna(0.5, 4.5, null); },
       yak: function () {
         if (yanik) { yaz(T.yakZaten); return; }
         if (!asili) { yaz(T.yakAsili); return; }
         if (gaz < 1) { yaz(T.yakBos); return; }
-        gaz--; yanik = true; yaz(T.yandi);
+        gaz--; yanik = true; yaz(T.yandi); vOyna(4.5, 16.5, 12.5);
       },
       gir: function () {
         if (!yanik) { yaz(T.girYok); return; }
@@ -62,8 +73,8 @@
         }, 700);
       },
       ilac: function () { can = Math.min(100, can + 60); yaz(T.ilac); },
-      al: function () { if (!asili) { yaz(T.alYok); return; } dur(); asili = false; yanik = false; yaz(T.al); },
-      sifirla: function () { dur(); gaz = 0; asili = false; yanik = false; can = 100; yaz(T.sifirla); }
+      al: function () { if (!asili) { yaz(T.alYok); return; } dur(); asili = false; yanik = false; yaz(T.al); vOyna(17.5, 21, null); },
+      sifirla: function () { dur(); vSifirla(); gaz = 0; asili = false; yanik = false; can = 100; yaz(T.sifirla); }
     };
     kok.addEventListener("click", function (e) {
       var b = e.target.closest("[data-adim]"); if (!b) return;

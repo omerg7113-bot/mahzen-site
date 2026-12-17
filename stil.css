@@ -171,3 +171,7 @@ details.soru div { padding: 0 1rem .6rem; }
 .klip { margin: 0 0 28px; }
 .klip video { width: 100%; height: auto; display: block; background: #000; border: 1px solid var(--cerceve, #2a211c); }
 .klip figcaption { margin-top: 8px; font-size: .95rem; line-height: 1.5; }
+
+.sahne-video { aspect-ratio: 16 / 9; }
+.sahne-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #050403; }
+.kayit-etiket { position: absolute; left: 10px; top: 10px; padding: 3px 9px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--yazi); background: rgba(5,4,3,.72); border: 1px solid var(--cerceve); }
