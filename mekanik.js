@@ -123,3 +123,46 @@
     hedef.forEach(function (e) { e.classList.add("bekle"); g.observe(e); });
   }
 })();
+
+/* ---- Döndürülebilir model görünümü: kare dizisi, sürükle / ok tuşları / düğmeler ---- */
+(function () {
+  var kaplar = document.querySelectorAll(".dondur");
+  if (!kaplar.length) return;
+  kaplar.forEach(function (k) {
+    var yol = k.getAttribute("data-yol");
+    var n = parseInt(k.getAttribute("data-adet"), 10) || 24;
+    var sahne = k.querySelector(".dondur-sahne");
+    var img = k.querySelector("img");
+    var kare = 0, basX = null, basKare = 0, yuklendi = false;
+    function ad(i) { return yol + ("0" + i).slice(-2) + ".jpg"; }
+    function yukle() {
+      if (yuklendi) return; yuklendi = true;
+      for (var i = 1; i < n; i++) { var p = new Image(); p.src = ad(i); }
+    }
+    function git(i) { kare = ((i % n) + n) % n; img.src = ad(kare); }
+    function kullanildi() { sahne.classList.add("kullanildi"); yukle(); }
+    if ("IntersectionObserver" in window) {
+      var g = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { yukle(); g.disconnect(); } }, { rootMargin: "300px" });
+      g.observe(k);
+    } else { yukle(); }
+    sahne.addEventListener("pointerdown", function (e) {
+      basX = e.clientX; basKare = kare; sahne.classList.add("tutuyor"); kullanildi();
+      try { sahne.setPointerCapture(e.pointerId); } catch (x) {}
+    });
+    sahne.addEventListener("pointermove", function (e) {
+      if (basX === null) return;
+      var adim = Math.max(8, sahne.clientWidth / n);
+      git(basKare - Math.round((e.clientX - basX) / adim));
+    });
+    function birak() { basX = null; sahne.classList.remove("tutuyor"); }
+    sahne.addEventListener("pointerup", birak);
+    sahne.addEventListener("pointercancel", birak);
+    sahne.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { git(kare - 1); kullanildi(); e.preventDefault(); }
+      if (e.key === "ArrowRight") { git(kare + 1); kullanildi(); e.preventDefault(); }
+    });
+    k.querySelectorAll("button[data-yon]").forEach(function (b) {
+      b.addEventListener("click", function () { git(kare + parseInt(b.getAttribute("data-yon"), 10)); kullanildi(); });
+    });
+  });
+})();

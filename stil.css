@@ -175,3 +175,16 @@ details.soru div { padding: 0 1rem .6rem; }
 .sahne-video { aspect-ratio: 16 / 9; }
 .sahne-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #050403; }
 .kayit-etiket { position: absolute; left: 10px; top: 10px; padding: 3px 9px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--yazi); background: rgba(5,4,3,.72); border: 1px solid var(--cerceve); }
+
+/* ---- Döndürülebilir model görünümü (kare dizisi, indirilebilir 3B dosya yok) ---- */
+.dondur { margin: 1.5rem 0; max-width: 460px; border: 1px solid var(--cerceve); background: var(--panel); }
+.dondur.dar { max-width: 340px; }
+.dondur-sahne { position: relative; background: #000; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.dondur-sahne.tutuyor { cursor: grabbing; }
+.dondur-sahne img { display: block; width: 100%; height: auto; pointer-events: none; -webkit-user-drag: none; }
+.dondur-ipucu { position: absolute; left: 50%; bottom: .6rem; transform: translateX(-50%); padding: .15rem .7rem; background: rgba(11,9,8,.85); border: 1px solid var(--cerceve); letter-spacing: .12em; font-size: .9rem; transition: opacity .4s; }
+.dondur-sahne.kullanildi .dondur-ipucu { opacity: 0; }
+.dondur-kontrol { display: flex; justify-content: center; gap: .6rem; padding: .5rem; border-top: 1px solid var(--cerceve); }
+.dondur-kontrol button { width: 3rem; height: 2.4rem; font: inherit; font-size: 1.4rem; line-height: 1; color: var(--yazi); background: var(--zemin); border: 1px solid var(--cerceve); cursor: pointer; }
+.dondur-kontrol button:hover { background: var(--panel); border-color: var(--yazi); }
+.dondur figcaption { padding: .6rem .9rem .8rem; font-size: .95rem; line-height: 1.55; border-top: 1px solid var(--cerceve); }
